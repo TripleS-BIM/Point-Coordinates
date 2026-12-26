@@ -6,7 +6,8 @@ Get the real coordinates of any point, pile or footing corner – like a Revit s
 
 **⬇️ Download:** [Point_Coordinates_V.01.zip](https://github.com/TripleS-BIM/Point-Coordinates/raw/main/Point_Coordinates_V.01.zip)
 
-**🎬 Video guide:** _coming soon_
+**🎬 Video guide:** [Point Coordinates for Revit – how to use it (2 min)](https://youtu.be/JWuew60PAUs)  
+**🛠️ Install video (same steps):** [How to install a Triple S Revit add-in](https://youtu.be/G6gZSmLL3XI)
 
 ---
 
@@ -15,18 +16,19 @@ Get the real coordinates of any point, pile or footing corner – like a Revit s
 - **Relative to Survey Point** (shared / real coordinates) or **Project Base Point**. Switching updates every point.
 - **Units:** metres (0.000) or millimetres (0).
 - **Three ways to add points**
-  - **Point Manually** – click anywhere in a plan; Revit snaps to centres, corners, edges and intersections. Space = finish.
+  - **Point Manually** – click anywhere in a plan; Revit snaps to centres, corners, edges and intersections. Esc = stop.
   - **Center of Element** – one point at the centre of each selected pile or column.
-  - **Corner of Element** – a point on every corner of each selected footing / pile cap / slab, starting at the south-west corner, anticlockwise (F1 → F1-1 … F1-4).
-  - Select elements the normal Revit way (click, Ctrl+click, box). Points appear at once. Click empty space or press Space = done, Esc = cancel.
-- **Names:** Next mark + count-up step (P0102 +1 → P0103). Rename by double-click / F2, Renumber…; names stay unique.
+  - **Corner of Element** – a point on every corner of each selected footing / pile cap / slab, starting at the south-west corner, anticlockwise (F1 → F1-1 … F1-4). A slab with many separate parts gets the corners / centre of every part.
+  - Select elements the normal Revit way (click, Ctrl+click, box). Points appear at once. Esc or the button again = stop (points stay; Ctrl+Z removes them).
+  - Points **belong to their element**: move or rotate the footing / pile and its points follow; delete it and its points (and labels) go too.
+- **Names:** element points take the element's Mark (or the next free name). Next mark always shows the first free name (P01 …) + count-up step (P0102 +1 → P0103). Rename by double-click / F2, Renumber…; duplicate names are refused.
 - **Live window:** moving, copying, deleting or undoing points in Revit updates the list. Click a row to select the point, double-click a coordinate to move the point by typing.
 - **Show labels / Spot coordinates** – live switches; labels are placed without overlapping.
-- Points are always visible in the plan you make them in – also for piles and footings cut by the view range.
+- Points are **2D Detail Items**: only in the view where you place them – nothing in 3D, Navisworks or IFC. **Copy to view…** shows the same points in other plans.
 - **Schedule** "Point Coordinates" and **Export to Excel** (.xlsx) for the surveyor.
-- **Marker shape:** compass star (default), survey target or survey station, in Triple S yellow. With nothing selected the shape is used for new points; select points first to change them. Marker size changes live (selected points, or all if none is selected).
-- **Tag with:** Text (Mark) is always available; every Generic Model tag family you load (one that shows the Mark) appears in the list too.
-- Points are Generic Models – if you can't see them, check Visibility/Graphics: Generic Models and the "Point Coordinates" sub-category must be on (also in the view template). The tool warns you when new points are hidden.
+- **Marker shape:** C Circle + cross (default), D Filled dot, G Survey target. Shape and Marker size are live: the selected points, or all points if none is selected – and every new point.
+- **Tag with:** Text (Mark) is always available; every Detail Item tag family loaded in the project appears in the list too (use one whose label shows the Mark).
+- Can't see the points? Turn on **Detail Items** in Visibility/Graphics or the view template. The tool warns you when a new point is hidden and can turn Detail Items on for you.
 
 ## Install
 
@@ -52,7 +54,7 @@ To remove: close Revit and run `UNINSTALL.bat` (your points stay in the models).
 
 ## What's new
 
-**V.01 (24 Dec 2026)** – first release.
+**V.01 (26 Dec 2026)** – first release: points as 2D Detail Items, marker shapes C / D / G, points follow their element, no overlapping labels, Copy to view…, Esc to stop.
 
 ## Support
 
